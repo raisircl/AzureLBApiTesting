@@ -1,0 +1,6 @@
+@AzureLBApiTesting_HostAddress = http://localhost:5147
+
+GET {{AzureLBApiTesting_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
